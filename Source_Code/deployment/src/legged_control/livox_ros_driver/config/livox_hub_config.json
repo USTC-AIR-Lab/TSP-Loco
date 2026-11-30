@@ -1,0 +1,29 @@
+{
+    "hub_config": {
+        "broadcast_code": "REPLACE_CODE_01",
+        "enable_connect": false,
+        "coordinate": 0
+    },
+    "lidar_config": [
+        {
+            "broadcast_code": "REPLACE_CODE_02",
+            "return_mode": 0,
+            "imu_rate": 0
+        },
+        {
+            "broadcast_code": "REPLACE_CODE_03",
+            "return_mode": 0,
+            "imu_rate": 0
+        },
+        {
+            "broadcast_code": "REPLACE_CODE_04",
+            "return_mode": 0,
+            "imu_rate": 0
+        },
+        {
+            "broadcast_code": "REPLACE_CODE_05",
+            "return_mode": 0,
+            "imu_rate": 0
+        }
+    ]
+}

@@ -1,0 +1,3181 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="map">
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.4235294117647059 0.0392156862745098 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.8705882352941177 0.8117647058823529 0.7647058823529411 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="1 0.41 0.41 1" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="wood">
+    <color rgba="0.82 0.59 0.35 1.0" />
+  </material>
+  <link name="world" />
+  <joint name="pallet_0_0_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.400000 0.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_0_5" />
+  </joint>
+  <link name="pallet_0_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_0_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 1.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_0_6" />
+  </joint>
+  <link name="pallet_0_0_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_0_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 1.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_0_0_7" />
+  </joint>
+  <link name="pallet_0_0_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_0_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="0.400000 1.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_0_1" />
+  </joint>
+  <link name="pipe_0_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_0_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="0.818750 0.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_0_2" />
+  </joint>
+  <link name="pipe_0_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_0_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 0.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_0_3" />
+  </joint>
+  <link name="pipe_0_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_0_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 0.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_0_0_4" />
+  </joint>
+  <link name="pipe_0_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_1_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.400000 2.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_1_5" />
+  </joint>
+  <link name="pallet_0_1_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_1_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 3.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_1_6" />
+  </joint>
+  <link name="pallet_0_1_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_1_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 3.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_0_1_7" />
+  </joint>
+  <link name="pallet_0_1_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_1_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="0.400000 3.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_1_1" />
+  </joint>
+  <link name="pipe_0_1_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_1_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="0.818750 2.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_1_2" />
+  </joint>
+  <link name="pipe_0_1_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_1_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 2.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_1_3" />
+  </joint>
+  <link name="pipe_0_1_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_1_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 2.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_0_1_4" />
+  </joint>
+  <link name="pipe_0_1_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_2_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.400000 4.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_2_5" />
+  </joint>
+  <link name="pallet_0_2_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_2_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 5.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_2_6" />
+  </joint>
+  <link name="pallet_0_2_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_2_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 5.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_0_2_7" />
+  </joint>
+  <link name="pallet_0_2_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_2_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="0.400000 5.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_2_1" />
+  </joint>
+  <link name="pipe_0_2_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_2_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="0.818750 4.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_2_2" />
+  </joint>
+  <link name="pipe_0_2_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_2_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 4.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_2_3" />
+  </joint>
+  <link name="pipe_0_2_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_2_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 4.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_0_2_4" />
+  </joint>
+  <link name="pipe_0_2_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_3_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.400000 6.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_3_5" />
+  </joint>
+  <link name="pallet_0_3_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_3_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 7.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_0_3_6" />
+  </joint>
+  <link name="pallet_0_3_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_0_3_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.600000 7.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_0_3_7" />
+  </joint>
+  <link name="pallet_0_3_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_3_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="0.400000 7.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_3_1" />
+  </joint>
+  <link name="pipe_0_3_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_3_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="0.818750 6.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_3_2" />
+  </joint>
+  <link name="pipe_0_3_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_3_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 6.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_0_3_3" />
+  </joint>
+  <link name="pipe_0_3_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_0_3_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="1.600000 6.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_0_3_4" />
+  </joint>
+  <link name="pipe_0_3_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_0_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.400000 0.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_0_5" />
+  </joint>
+  <link name="pallet_1_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_0_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 1.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_0_6" />
+  </joint>
+  <link name="pallet_1_0_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_0_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 1.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_1_0_7" />
+  </joint>
+  <link name="pallet_1_0_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_0_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="2.400000 1.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_0_1" />
+  </joint>
+  <link name="pipe_1_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_0_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="2.818750 0.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_0_2" />
+  </joint>
+  <link name="pipe_1_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_0_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 0.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_0_3" />
+  </joint>
+  <link name="pipe_1_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_0_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 0.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_1_0_4" />
+  </joint>
+  <link name="pipe_1_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_1_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.400000 2.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_1_5" />
+  </joint>
+  <link name="pallet_1_1_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_1_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="2.400000 3.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_1_1" />
+  </joint>
+  <link name="pipe_1_1_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_1_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="2.818750 2.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_1_2" />
+  </joint>
+  <link name="pipe_1_1_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_2_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.400000 4.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_2_5" />
+  </joint>
+  <link name="pallet_1_2_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_2_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 5.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_2_6" />
+  </joint>
+  <link name="pallet_1_2_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_2_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 5.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_1_2_7" />
+  </joint>
+  <link name="pallet_1_2_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_2_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="2.400000 5.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_2_1" />
+  </joint>
+  <link name="pipe_1_2_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_2_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="2.818750 4.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_2_2" />
+  </joint>
+  <link name="pipe_1_2_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_2_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 4.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_2_3" />
+  </joint>
+  <link name="pipe_1_2_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_2_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 4.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_1_2_4" />
+  </joint>
+  <link name="pipe_1_2_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_3_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.400000 6.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_3_5" />
+  </joint>
+  <link name="pallet_1_3_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_3_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 7.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_1_3_6" />
+  </joint>
+  <link name="pallet_1_3_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_1_3_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="3.600000 7.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_1_3_7" />
+  </joint>
+  <link name="pallet_1_3_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_3_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="2.400000 7.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_3_1" />
+  </joint>
+  <link name="pipe_1_3_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_3_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="2.818750 6.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_3_2" />
+  </joint>
+  <link name="pipe_1_3_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_3_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 6.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_1_3_3" />
+  </joint>
+  <link name="pipe_1_3_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_1_3_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="3.600000 6.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_1_3_4" />
+  </joint>
+  <link name="pipe_1_3_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_0_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="4.400000 0.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_0_5" />
+  </joint>
+  <link name="pallet_2_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_0_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 1.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_0_6" />
+  </joint>
+  <link name="pallet_2_0_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_0_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 1.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_2_0_7" />
+  </joint>
+  <link name="pallet_2_0_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_0_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="4.400000 1.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_0_1" />
+  </joint>
+  <link name="pipe_2_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_0_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="4.818750 0.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_0_2" />
+  </joint>
+  <link name="pipe_2_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_0_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 0.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_0_3" />
+  </joint>
+  <link name="pipe_2_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_0_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 0.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_2_0_4" />
+  </joint>
+  <link name="pipe_2_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_1_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="4.400000 2.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_1_5" />
+  </joint>
+  <link name="pallet_2_1_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_1_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 3.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_1_6" />
+  </joint>
+  <link name="pallet_2_1_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_1_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 3.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_2_1_7" />
+  </joint>
+  <link name="pallet_2_1_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_1_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="4.400000 3.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_1_1" />
+  </joint>
+  <link name="pipe_2_1_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_1_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="4.818750 2.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_1_2" />
+  </joint>
+  <link name="pipe_2_1_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_1_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 2.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_1_3" />
+  </joint>
+  <link name="pipe_2_1_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_1_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 2.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_2_1_4" />
+  </joint>
+  <link name="pipe_2_1_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_2_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 5.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_2_6" />
+  </joint>
+  <link name="pallet_2_2_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_2_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 5.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_2_2_7" />
+  </joint>
+  <link name="pallet_2_2_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_2_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 4.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_2_3" />
+  </joint>
+  <link name="pipe_2_2_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_2_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 4.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_2_2_4" />
+  </joint>
+  <link name="pipe_2_2_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_3_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="4.400000 6.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_3_5" />
+  </joint>
+  <link name="pallet_2_3_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_3_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 7.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_2_3_6" />
+  </joint>
+  <link name="pallet_2_3_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_2_3_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="5.600000 7.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_2_3_7" />
+  </joint>
+  <link name="pallet_2_3_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_3_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="4.400000 7.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_3_1" />
+  </joint>
+  <link name="pipe_2_3_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_3_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="4.818750 6.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_3_2" />
+  </joint>
+  <link name="pipe_2_3_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_3_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 6.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_2_3_3" />
+  </joint>
+  <link name="pipe_2_3_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_2_3_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="5.600000 6.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_2_3_4" />
+  </joint>
+  <link name="pipe_2_3_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_0_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="6.400000 0.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_0_5" />
+  </joint>
+  <link name="pallet_3_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_0_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 1.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_0_6" />
+  </joint>
+  <link name="pallet_3_0_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_0_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 1.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_3_0_7" />
+  </joint>
+  <link name="pallet_3_0_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_0_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="6.400000 1.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_0_1" />
+  </joint>
+  <link name="pipe_3_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_0_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="6.818750 0.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_0_2" />
+  </joint>
+  <link name="pipe_3_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_0_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 0.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_0_3" />
+  </joint>
+  <link name="pipe_3_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_0_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 0.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_3_0_4" />
+  </joint>
+  <link name="pipe_3_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_1_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="6.400000 2.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_1_5" />
+  </joint>
+  <link name="pallet_3_1_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_1_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 3.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_1_6" />
+  </joint>
+  <link name="pallet_3_1_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_1_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 3.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_3_1_7" />
+  </joint>
+  <link name="pallet_3_1_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_1_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="6.400000 3.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_1_1" />
+  </joint>
+  <link name="pipe_3_1_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_1_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="6.818750 2.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_1_2" />
+  </joint>
+  <link name="pipe_3_1_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_1_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 2.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_1_3" />
+  </joint>
+  <link name="pipe_3_1_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_1_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 2.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_3_1_4" />
+  </joint>
+  <link name="pipe_3_1_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_2_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="6.400000 4.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_2_5" />
+  </joint>
+  <link name="pallet_3_2_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_2_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 5.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_2_6" />
+  </joint>
+  <link name="pallet_3_2_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_2_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 5.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_3_2_7" />
+  </joint>
+  <link name="pallet_3_2_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_2_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="6.400000 5.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_2_1" />
+  </joint>
+  <link name="pipe_3_2_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_2_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="6.818750 4.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_2_2" />
+  </joint>
+  <link name="pipe_3_2_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_2_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 4.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_2_3" />
+  </joint>
+  <link name="pipe_3_2_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_2_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 4.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_3_2_4" />
+  </joint>
+  <link name="pipe_3_2_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_3_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="6.400000 6.600000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_3_5" />
+  </joint>
+  <link name="pallet_3_3_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_3_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 7.400000 0.028125" />
+    <parent link="world" />
+    <child link="pallet_3_3_6" />
+  </joint>
+  <link name="pallet_3_3_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pallet_3_3_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="7.600000 7.400000 0.084375" />
+    <parent link="world" />
+    <child link="pallet_3_3_7" />
+  </joint>
+  <link name="pallet_3_3_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pallet/pallet_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_3_1_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="6.400000 7.218750 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_3_1" />
+  </joint>
+  <link name="pipe_3_3_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_3_2_joint" type="fixed">
+    <origin rpy="1.5707963267950003 0.0 0.0" xyz="6.818750 6.400000 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_3_2" />
+  </joint>
+  <link name="pipe_3_3_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_3_3_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 6.781250 0.037500" />
+    <parent link="world" />
+    <child link="pipe_3_3_3" />
+  </joint>
+  <link name="pipe_3_3_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="pipe_3_3_4_joint" type="fixed">
+    <origin rpy="0.0 1.5707963267950003 0.0" xyz="7.600000 6.781250 0.093750" />
+    <parent link="world" />
+    <child link="pipe_3_3_4" />
+  </joint>
+  <link name="pipe_3_3_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/pipe/pipe_3.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+</robot>

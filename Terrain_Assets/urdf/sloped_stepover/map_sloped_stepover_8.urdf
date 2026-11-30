@@ -1,0 +1,1239 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="map">
+  <link name="world" />
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.4235294117647059 0.0392156862745098 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.8705882352941177 0.8117647058823529 0.7647058823529411 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="1 0.41 0.41 1" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="wood">
+    <color rgba="0.82 0.59 0.35 1.0" />
+  </material>
+  <joint name="stepover2_1_0_0_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 0.600000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_0" />
+  </joint>
+  <link name="stepover2_1_0_0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_0_1_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 1.800000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_1" />
+  </joint>
+  <link name="stepover2_1_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_0_2_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 3.000000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_2" />
+  </joint>
+  <link name="stepover2_1_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_0_3_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 4.200000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_3" />
+  </joint>
+  <link name="stepover2_1_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_0_4_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 5.400000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_4" />
+  </joint>
+  <link name="stepover2_1_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_0_5_joint" type="fixed">
+    <origin rpy="0 -0.2618 0" xyz="2.346170 6.600000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_0_5" />
+  </joint>
+  <link name="stepover2_1_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_0_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 0.600000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_0" />
+  </joint>
+  <link name="stepover2_2_0_0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_1_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 1.800000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_1" />
+  </joint>
+  <link name="stepover2_2_0_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_2_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 3.000000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_2" />
+  </joint>
+  <link name="stepover2_2_0_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_3_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 4.200000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_3" />
+  </joint>
+  <link name="stepover2_2_0_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_4_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 5.400000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_4" />
+  </joint>
+  <link name="stepover2_2_0_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_0_5_joint" type="fixed">
+    <origin rpy="-0.2618 0 1.5708" xyz="2.320288 6.600000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_0_5" />
+  </joint>
+  <link name="stepover2_2_0_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_0_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 0.600000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_0" />
+  </joint>
+  <link name="stepover2_1_5_0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_1_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 1.800000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_1" />
+  </joint>
+  <link name="stepover2_1_5_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_2_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 3.000000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_2" />
+  </joint>
+  <link name="stepover2_1_5_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_3_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 4.200000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_3" />
+  </joint>
+  <link name="stepover2_1_5_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_4_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 5.400000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_4" />
+  </joint>
+  <link name="stepover2_1_5_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_1_5_5_joint" type="fixed">
+    <origin rpy="0 0.2618 0" xyz="4.690274 6.600000 0.358879" />
+    <parent link="world" />
+    <child link="stepover2_1_5_5" />
+  </joint>
+  <link name="stepover2_1_5_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_0_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 0.600000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_0" />
+  </joint>
+  <link name="stepover2_2_5_0">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_1_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 1.800000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_1" />
+  </joint>
+  <link name="stepover2_2_5_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_2_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 3.000000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_2" />
+  </joint>
+  <link name="stepover2_2_5_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_3_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 4.200000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_3" />
+  </joint>
+  <link name="stepover2_2_5_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_4_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 5.400000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_4" />
+  </joint>
+  <link name="stepover2_2_5_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stepover2_2_5_5_joint" type="fixed">
+    <origin rpy="0.2618 0 1.5708" xyz="4.716156 6.600000 0.455472" />
+    <parent link="world" />
+    <child link="stepover2_2_5_5" />
+  </joint>
+  <link name="stepover2_2_5_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="../../meshes/stepover2/stepover2_8.obj" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="floor_1_joint" type="fixed">
+    <origin rpy="0.0 -0.2618 0.0" xyz="2.36040509 4 0.30575322"/>
+    <parent link="world"/>
+    <child link="floor_1"/>
+  </joint>
+  <!-- link -->
+  <link name="floor_1">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <box size="2.4 8 0.01"/> <!-- box length, width, height -->
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/> <!-- set color -->
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <box size="2.4 8 0.01"/> <!-- box length, width, height -->
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/> <!-- set color -->
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="floor_2_joint" type="fixed">
+    <origin rpy="0.0 0.2618 0.0" xyz="4.676038876 4 0.30575322"/>
+    <parent link="world"/>
+    <child link="floor_2"/>
+  </joint>
+  <!-- link -->
+  <link name="floor_2">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <box size="2.4 8 0.01"/> <!-- box length, width, height -->
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/> <!-- set color -->
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <box size="2.4 8 0.01"/> <!-- box length, width, height -->
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/> <!-- set color -->
+      </material>
+    </collision>
+  </link>
+
+  <!-- fixed joint -->
+  <joint name="stepover1_1_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 0.6 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_1"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_1">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_1_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 1.8 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_2"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_2">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_1_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 3 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_3"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_3">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_1_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 4.2 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_4"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_4">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_1_5_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 5.4 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_5"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_5">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_1_6_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="0.6 6.6 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_1_6"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_1_6">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 0.6 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_1"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_1">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 1.8 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_2"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_2">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 3 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_3"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_3">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 4.2 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_4"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_4">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_5_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 5.4 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_5"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_5">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepover1_2_6_joint" type="fixed">
+    <origin rpy="0.0 0.0 1.5708" xyz="6.436443966 6.6 0.05"/>
+    <parent link="world"/>
+    <child link="stepover1_2_6"/>
+  </joint>
+  <!-- link -->
+  <link name="stepover1_2_6">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepover1/stepover1_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+
+</robot>

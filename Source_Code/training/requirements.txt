@@ -1,0 +1,10 @@
+# Version pins inherited from the R1 snapshot.
+matplotlib==3.7.5
+numpy==1.24.1
+tensorboard==2.14.0
+
+# Direct terrain-loader dependencies missing from the R1 list.
+# Versions and transitive compatibility need environment validation; see README.md.
+urdfpy
+trimesh
+scipy

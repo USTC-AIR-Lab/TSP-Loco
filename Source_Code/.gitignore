@@ -1,0 +1,64 @@
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+isaacgym/
+
+# Training outputs (required deployment policies remain tracked)
+training/legged_gym/logs/
+training/runs/
+training/wandb/
+*.pth
+*.ckpt
+
+# Catkin / CMake outputs
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+CMakeCache.txt
+CMakeFiles/
+compile_commands.json
+
+# Runtime recordings and caches
+*.bag
+*.grid
+*.log
+deployment/src/FAST_LIO/Log/*
+!deployment/src/FAST_LIO/Log/README.txt
+deployment/src/FAST_LIO/PCD/*
+!deployment/src/FAST_LIO/PCD/README.txt
+
+# Release archives are built outside this repository
+release_artifacts/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*Zone.Identifier
+
+# Local secrets, certificates, and machine-specific configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.netrc
+.ssh/
+.aws/
+id_rsa
+id_ed25519
+credentials.json
+*.local.yaml
+*.local.yml
+*.local.json

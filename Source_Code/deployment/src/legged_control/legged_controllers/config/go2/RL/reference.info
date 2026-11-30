@@ -1,0 +1,76 @@
+targetDisplacementVelocity          0.5;
+targetRotationVelocity              1.57;
+
+comHeight                           0.3
+
+defaultJointState
+{
+   (0,0)   0.10   ; LF_HAA
+   (1,0)   0.80   ; LF_HFE
+   (2,0)  -1.50   ; LF_KFE
+   (3,0)   0.10   ; RL_HAA
+   (4,0)   1.00   ; RL_HFE
+   (5,0)  -1.50   ; RL_KFE
+   (6,0)  -0.10   ; RH_HAA
+   (7,0)   0.80   ; RH_HFE
+   (8,0)  -1.50   ; RH_KFE
+   (9,0)  -0.10   ; RH_HAA
+   (10,0)  1.00   ; RH_HFE
+   (11,0) -1.50   ; RH_KFE
+}
+
+maxJointAngle
+{
+   [0]  0.802   ; HAA
+   [1]  4.188   ; HFE
+   [2]  -0.916  ; KFE
+}
+
+
+minJointAngle
+{
+   [0]  -0.802  ; HAA
+   [1]  -1.047  ; HFE
+   [2]  -2.696  ; KFE
+}
+
+maxJointVelocity
+{
+   [0]  30.0   ; HAA
+   [1]  30.0   ; HFE
+   [2]  30.0  ; KFE
+}
+
+maxTorque
+{
+   [0]  30 ; tau_max
+   [1]  100 ; p_max
+   [2]  100  ; d_max
+}
+
+
+initialModeSchedule
+{
+  modeSequence
+  {
+    [0]  STANCE
+    [1]  STANCE
+  }
+  eventTimes
+  {
+    [0]  0.5
+  }
+}
+
+defaultModeSequenceTemplate
+{
+  modeSequence
+  {
+    [0]  STANCE
+  }
+  switchingTimes
+  {
+    [0]  0.0
+    [1]  1.0
+  }
+}

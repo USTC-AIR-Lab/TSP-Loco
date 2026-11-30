@@ -1,0 +1,6 @@
+# Loaded into the net_controller_node private namespace by rl_control.launch.
+# tf2 roll/pitch from /trunk_imu. Entry thresholds are from the downloaded
+# deployment; the continuous hold is a release integration correction.
+recovery_roll_threshold_deg: 60.0
+recovery_pitch_threshold_deg: 90.0
+recovery_hold_seconds: 1.0

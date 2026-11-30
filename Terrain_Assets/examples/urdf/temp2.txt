@@ -1,0 +1,50 @@
+ramp_
+disk_
+
+0.09508599999999999
+0.108086
+
+<visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="package://ICRA2024_Quadruped_Competition/meshes/visual/ramp.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="package://ICRA2024_Quadruped_Competition/meshes/visual/ramp.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+<visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+
+<static>true</static>
+<static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+
+

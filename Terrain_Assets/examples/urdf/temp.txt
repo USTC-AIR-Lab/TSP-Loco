@@ -1,0 +1,320 @@
+<!-- fixed joint -->
+  <joint name="disk_67_joint" type="fixed">
+    <origin rpy="0.0 0.5236 0.0" xyz="2.420839 2.738000 0.627476"/>
+    <parent link="world"/>
+    <child link="disk_67"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_67">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_67">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_68_joint" type="fixed">
+    <origin rpy="0.2618 0.2618 0.0" xyz="2.420839 3.288000 0.627476"/>
+    <parent link="world"/>
+    <child link="disk_68"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_68">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_68">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_69_joint" type="fixed">
+    <origin rpy="0.0 0.5236 0.0" xyz="3.454379 2.738000 0.350540"/>
+    <parent link="world"/>
+    <child link="disk_69"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_69">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_69">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_70_joint" type="fixed">
+    <origin rpy="0.2618 0.2618 0.0" xyz="3.454379 3.288000 0.350540"/>
+    <parent link="world"/>
+    <child link="disk_70"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_70">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_70">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_71_joint" type="fixed">
+    <origin rpy="-0.2618 0.2618 0.0" xyz="2.937609 2.738000 0.489008"/>
+    <parent link="world"/>
+    <child link="disk_71"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_71">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_71">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_72_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="2.937609 3.288000 0.489008"/>
+    <parent link="world"/>
+    <child link="disk_72"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_72">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_72">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_73_joint" type="fixed">
+    <origin rpy="-0.2618 0.2618 0.0" xyz="3.971150 2.738000 0.212072"/>
+    <parent link="world"/>
+    <child link="disk_73"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_73">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_73">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>
+  <!-- fixed joint -->
+  <joint name="disk_74_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="3.971150 3.288000 0.212072"/>
+    <parent link="world"/>
+    <child link="disk_74"/>
+  </joint>
+  <!-- link -->
+  <link name="disk_74">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <cylinder radius="0.25" length="0.006"/>
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- gazebo -->
+  <gazebo reference="disk_74">
+    <static>true</static>
+    <mu1>0.6</mu1>
+    <mu2>0.6</mu2>
+  </gazebo>

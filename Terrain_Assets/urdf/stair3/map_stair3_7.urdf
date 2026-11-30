@@ -1,0 +1,1114 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="map">
+  <link name="world" />
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.4235294117647059 0.0392156862745098 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.8705882352941177 0.8117647058823529 0.7647058823529411 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="1 0.41 0.41 1" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="wood">
+    <color rgba="0.82 0.59 0.35 1.0" />
+  </material>
+  <joint name="stair_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.130714" />
+    <parent link="world" />
+    <child link="stair_1" />
+  </joint>
+  <link name="stair_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.7 7.7 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.7 7.7 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.266429" />
+    <parent link="world" />
+    <child link="stair_2" />
+  </joint>
+  <link name="stair_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.4 7.4 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.4 7.4 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.402143" />
+    <parent link="world" />
+    <child link="stair_3" />
+  </joint>
+  <link name="stair_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.1000000000000005 7.1000000000000005 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.1000000000000005 7.1000000000000005 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.537857" />
+    <parent link="world" />
+    <child link="stair_4" />
+  </joint>
+  <link name="stair_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.800000000000001 6.800000000000001 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.800000000000001 6.800000000000001 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_5_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.673571" />
+    <parent link="world" />
+    <child link="stair_5" />
+  </joint>
+  <link name="stair_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.5 6.5 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.5 6.5 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_6_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.809286" />
+    <parent link="world" />
+    <child link="stair_6" />
+  </joint>
+  <link name="stair_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.2 6.2 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.2 6.2 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_7_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 0.945000" />
+    <parent link="world" />
+    <child link="stair_7" />
+  </joint>
+  <link name="stair_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.9 5.9 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.9 5.9 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_8_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 1.080714" />
+    <parent link="world" />
+    <child link="stair_8" />
+  </joint>
+  <link name="stair_8">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.6 5.6 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.6 5.6 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_9_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 1.216429" />
+    <parent link="world" />
+    <child link="stair_9" />
+  </joint>
+  <link name="stair_9">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.300000000000001 5.300000000000001 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.300000000000001 5.300000000000001 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_10_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 1.352143" />
+    <parent link="world" />
+    <child link="stair_10" />
+  </joint>
+  <link name="stair_10">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.0 5.0 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.0 5.0 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_11_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 1.487857" />
+    <parent link="world" />
+    <child link="stair_11" />
+  </joint>
+  <link name="stair_11">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.7 4.7 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.7 4.7 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="stair_12_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 4.000000 1.623571" />
+    <parent link="world" />
+    <child link="stair_12" />
+  </joint>
+  <link name="stair_12">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.4000000000000004 4.4 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.4000000000000004 4.4 0.01" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+
+  <joint name="debris_1_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="1.825000 4.000000 0.746429" />
+    <parent link="world" />
+    <child link="debris_1_1" />
+  </joint>
+  <link name="debris_1_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.35 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.35 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_1_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="7.175000 4.000000 0.746429" />
+    <parent link="world" />
+    <child link="debris_1_2" />
+  </joint>
+  <link name="debris_1_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.35 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.35 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_1_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 0.825000 0.746429" />
+    <parent link="world" />
+    <child link="debris_1_3" />
+  </joint>
+  <link name="debris_1_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.35 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.35 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_1_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 7.175000 0.746429" />
+    <parent link="world" />
+    <child link="debris_1_4" />
+  </joint>
+  <link name="debris_1_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.35 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.35 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_2_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="1.975000 4.000000 0.882143" />
+    <parent link="world" />
+    <child link="debris_2_1" />
+  </joint>
+  <link name="debris_2_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.05 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.05 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_2_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="7.025000 4.000000 0.882143" />
+    <parent link="world" />
+    <child link="debris_2_2" />
+  </joint>
+  <link name="debris_2_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.05 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 6.05 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_2_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 0.975000 0.882143" />
+    <parent link="world" />
+    <child link="debris_2_3" />
+  </joint>
+  <link name="debris_2_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.05 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.05 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_2_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 7.025000 0.882143" />
+    <parent link="world" />
+    <child link="debris_2_4" />
+  </joint>
+  <link name="debris_2_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.05 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.05 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_3_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="2.125000 4.000000 1.017857" />
+    <parent link="world" />
+    <child link="debris_3_1" />
+  </joint>
+  <link name="debris_3_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 5.75 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 5.75 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_3_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="6.875000 4.000000 1.017857" />
+    <parent link="world" />
+    <child link="debris_3_2" />
+  </joint>
+  <link name="debris_3_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 5.75 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="0.0375 5.75 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_3_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 1.125000 1.017857" />
+    <parent link="world" />
+    <child link="debris_3_3" />
+  </joint>
+  <link name="debris_3_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.75 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.75 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="debris_3_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.500000 6.875000 1.017857" />
+    <parent link="world" />
+    <child link="debris_3_4" />
+  </joint>
+  <link name="debris_3_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.75 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.75 0.0375 0.067857" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  
+  <joint name="box_1_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.06785714285714287" />
+    <parent link="world" />
+    <child link="box_1" />
+  </joint>
+  <link name="box_1">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.6000000000000005 7.6000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.6000000000000005 7.6000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_2_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.2035714285714286" />
+    <parent link="world" />
+    <child link="box_2" />
+  </joint>
+  <link name="box_2">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.300000000000001 7.300000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.300000000000001 7.300000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_3_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.3392857142857143" />
+    <parent link="world" />
+    <child link="box_3" />
+  </joint>
+  <link name="box_3">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.000000000000001 7.000000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="6.000000000000001 7.000000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_4_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.4750000000000001" />
+    <parent link="world" />
+    <child link="box_4" />
+  </joint>
+  <link name="box_4">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.700000000000001 6.700000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.700000000000001 6.700000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_5_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.6107142857142858" />
+    <parent link="world" />
+    <child link="box_5" />
+  </joint>
+  <link name="box_5">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.4 6.4 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.4 6.4 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_6_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.7464285714285716" />
+    <parent link="world" />
+    <child link="box_6" />
+  </joint>
+  <link name="box_6">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.1000000000000005 6.1000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="5.1000000000000005 6.1000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_7_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 0.8821428571428572" />
+    <parent link="world" />
+    <child link="box_7" />
+  </joint>
+  <link name="box_7">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.800000000000001 5.800000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.800000000000001 5.800000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_8_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 1.017857142857143" />
+    <parent link="world" />
+    <child link="box_8" />
+  </joint>
+  <link name="box_8">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.5 5.5 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.5 5.5 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_9_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 1.1535714285714287" />
+    <parent link="world" />
+    <child link="box_9" />
+  </joint>
+  <link name="box_9">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.200000000000001 5.200000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="4.200000000000001 5.200000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_10_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 1.2892857142857144" />
+    <parent link="world" />
+    <child link="box_10" />
+  </joint>
+  <link name="box_10">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.9 4.9 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.9 4.9 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_11_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 1.4250000000000003" />
+    <parent link="world" />
+    <child link="box_11" />
+  </joint>
+  <link name="box_11">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.6 4.6000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.6 4.6000000000000005 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+  <joint name="box_12_joint" type="fixed">
+    <origin rpy="0.0 0.0 0.0" xyz="4.5 4 1.560714285714286" />
+    <parent link="world" />
+    <child link="box_12" />
+  </joint>
+  <link name="box_12">
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <mass value="1" />
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0" />
+    </inertial>
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.3000000000000003 4.300000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <geometry>
+        <box size="3.3000000000000003 4.300000000000001 0.13571428571428573" />
+      </geometry>
+      <material name="blue">
+        <color rgba="0 0 1 1" />
+      </material>
+    </collision>
+  </link>
+
+</robot>

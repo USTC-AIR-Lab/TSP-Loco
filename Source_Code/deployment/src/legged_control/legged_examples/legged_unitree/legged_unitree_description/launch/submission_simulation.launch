@@ -1,0 +1,33 @@
+<launch>
+  <arg name="gui" default="true"/>
+  <arg name="rviz" default="true"/>
+  <arg name="joy" default="true"/>
+  <arg name="paused" default="false"/>
+  <!-- Enables navigation nodes; the user must still select CTRL_MODE_AUTO. -->
+  <arg name="auto" default="false"/>
+  <!-- Simulation-only configuration derived from competition.world / map_0. -->
+  <arg name="map_name" default="simulation_course"/>
+  <arg name="way_points" default="simulation_course"/>
+  <arg name="tracking_config" default="simulation_course"/>
+
+  <include file="$(find legged_unitree_description)/launch/qrc.launch">
+    <arg name="robot_type" value="go2"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="paused" value="$(arg paused)"/>
+  </include>
+  <include file="$(find legged_controllers)/launch/rl_control.launch">
+    <arg name="robot_type" value="go2"/>
+    <arg name="rviz" value="$(arg rviz)"/>
+  </include>
+  <include if="$(arg joy)" file="$(find doggy_tele)/launch/doggy_joy.launch"/>
+  <group if="$(arg auto)">
+    <!-- Simulation ground truth only. Real deployment must use its localization TF. -->
+    <node name="simulation_localization" pkg="legged_unitree_description"
+          type="fake_localization.py" args="/ground_truth/state base" output="screen"/>
+    <include file="$(find spline_tracking)/launch/spline_tracking.launch">
+      <arg name="map_name" value="$(arg map_name)"/>
+      <arg name="way_points" value="$(arg way_points)"/>
+      <arg name="tracking_config" value="$(arg tracking_config)"/>
+    </include>
+  </group>
+</launch>

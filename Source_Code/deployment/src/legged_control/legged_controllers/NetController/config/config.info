@@ -1,0 +1,47 @@
+recovery_policy recovery.pt
+
+policy_names
+{
+   [0]   A.pt   ; L2 + A
+   [1]   recovery.pt   ; L2 + B 
+   [2]   A.pt  ; L2 + X
+   [3]   B.pt  ; L2 + Y
+   [4]   C.pt  ; L1 + A
+   [5]   D.pt  ; L1 + B
+   [6]   E.pt  ; L1 + X
+   [7]   F.pt  ; L1 + Y
+}
+
+
+
+
+num_dofs        12
+num_obs         45
+num_history     6
+action_scale    0.25
+ang_vel_scale   0.25
+dof_pos_scale   1.0
+dof_vel_scale   0.05
+
+default_angles_stand
+{
+   (0,0)   0.10   ; LF_HAA
+   (1,0)   0.80   ; LF_HFE
+   (2,0)  -1.50   ; LF_KFE
+   (3,0)  -0.10   ; RH_HAA
+   (4,0)   0.80   ; RH_HFE
+   (5,0)  -1.50   ; RH_KFE
+   (6,0)   0.10   ; RL_HAA
+   (7,0)   1.00   ; RL_HFE
+   (8,0)  -1.50   ; RL_KFE
+   (9,0)  -0.10   ; RH_HAA
+   (10,0)  1.00   ; RH_HFE
+   (11,0) -1.50   ; RH_KFE
+}
+
+cmd_scale
+{
+   (0,0)   2.0
+   (1,0)   2.0
+   (2,0)   0.25
+}

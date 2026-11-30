@@ -1,0 +1,25 @@
+doggy_joy:
+  max_vel_x: 1.5
+  max_vel_y: 1.2
+  max_yaw_rate: 3.0
+  max_body_roll: 0.5
+  max_body_pitch: 0.3
+  max_body_yaw: 0.3
+  body_height_max_delta: 0.15
+  body_height: 0.25
+  
+  bt_a: 2
+  bt_x: 3
+  bt_y: 0
+  bt_b: 1
+  bt_start: 9
+  bt_lt: 6
+  bt_lb: 4
+  bt_rt: 7
+  bt_rb: 5
+  # 摇杆轴映射
+  lx_axis: 0
+  ly_axis: 1
+  rx_axis: 3
+  ry_axis: 2
+

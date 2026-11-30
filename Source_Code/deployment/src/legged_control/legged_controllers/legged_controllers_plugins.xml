@@ -1,0 +1,10 @@
+<library path="lib/liblegged_controllers">
+
+    <class name="legged/RLController" type="legged::RLController"
+           base_class_type="controller_interface::ControllerBase">
+        <description>
+            The RL legged controller.
+        </description>
+    </class>
+
+</library>

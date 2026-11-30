@@ -1,0 +1,1990 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="map">
+  <link name="world" />
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.4235294117647059 0.0392156862745098 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.8705882352941177 0.8117647058823529 0.7647058823529411 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="1 0.41 0.41 1" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="wood">
+    <color rgba="0.82 0.59 0.35 1.0" />
+  </material>
+  <joint name="stepfield_1_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_1"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_1">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_2_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 0.150000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_2"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_2">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_3_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 0.150000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_3"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_3">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_4_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_4"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_4">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_5_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_5"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_5">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_6_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 0.450000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_6"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_6">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_7_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 0.150000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_7"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_7">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_8_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 1.050000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_8"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_8">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_9_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_9"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_9">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_10_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 0.750000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_10"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_10">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_11_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_11"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_11">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_12_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 1.050000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_12"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_12">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_13_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 1.050000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_13"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_13">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_14_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_14"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_14">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_15_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 1.050000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_15"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_15">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+<!-- fixed joint -->
+  <joint name="stepfield_16_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 1.050000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_16"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_16">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+<!-- fixed joint -->
+  <joint name="stepfield_17_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_17"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_17">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_18_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 1.050000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_18"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_18">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_19_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_19"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_19">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_20_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 0.750000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_20"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_20">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_21_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_21"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_21">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_22_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 0.750000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_22"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_22">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_23_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_23"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_23">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_24_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 0.450000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_24"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_24">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_25_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 0.150000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_25"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_25">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_26_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 0.450000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_26"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_26">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_27_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 0.150000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_27"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_27">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_28_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 0.150000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_28"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_28">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_57_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 2.250000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_57"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_57">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+<!-- fixed joint -->
+  <joint name="stepfield_58_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 2.250000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_58"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_58">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+<!-- fixed joint -->
+  <joint name="stepfield_59_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.150000 1.950000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_59"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_59">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_60_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 2.250000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_60"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_60">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_61_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 1.950000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_61"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_61">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_62_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 1.950000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_62"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_62">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_63_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.450000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_63"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_63">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_64_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_64"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_64">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_65_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_65"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_65">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_66_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 1.650000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_66"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_66">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="0.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_67_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="0.750000 1.350000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_67"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_67">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_68_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_68"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_68">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_69_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 1.350000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_69"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_69">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_70_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.050000 1.350000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_70"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_70">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_71_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_71"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_71">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_72_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 1.350000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_72"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_72">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_73_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.350000 1.350000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_73"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_73">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_74_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 1.950000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_74"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_74">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_75_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_75"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_75">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_76_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 1.650000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_76"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_76">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_77_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.650000 1.350000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_77"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_77">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_78_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 2.250000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_78"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_78">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_79_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 1.950000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_79"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_79">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_80_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 1.950000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_80"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_80">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_81_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="1.950000 1.650000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_81"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_81">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_82_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 2.250000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_82"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_82">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_83_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 2.250000 0.225000"/>
+    <parent link="world"/>
+    <child link="stepfield_83"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_83">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+  <!-- fixed joint -->
+  <joint name="stepfield_84_joint" type="fixed">
+    <origin rpy="0.0 -0.0 0.0" xyz="2.250000 1.950000 0.075000"/>
+    <parent link="world"/>
+    <child link="stepfield_84"/>
+  </joint>
+  <!-- link -->
+  <link name="stepfield_84">
+    <!-- inertial -->
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="1"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0" iyy="1.0" iyz="0.0" izz="1.0"/>
+    </inertial>
+    <!-- visual -->
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="0.92 0.93 0.90 1"/>
+      </material>
+    </visual>
+    <!-- collision -->
+    <collision>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="../../meshes/stepfield/stepfield_8.obj"/>
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1"/>
+      </material>
+    </collision>
+  </link>
+</robot>

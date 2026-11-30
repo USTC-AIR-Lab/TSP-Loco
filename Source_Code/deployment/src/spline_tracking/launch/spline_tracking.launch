@@ -1,0 +1,26 @@
+<launch>
+  <!-- A release example, not a verified competition map/route pairing. -->
+  <arg name="map_name" default="QRC1"/>
+  <arg name="way_points" default="QRC1_4"/>
+  <arg name="tracking_type" default="2"/>
+  <arg name="tracking_config" default="QRC1"/>
+  <arg name="map_frame" default="map"/>
+  <arg name="base_frame" default="base"/>
+  <arg name="tf_timeout" default="0.5"/>
+
+  <param name="way_points" value="$(arg way_points)"/>
+  <param name="region_points" value="$(arg map_name)"/>
+  <param name="tracking_type" value="$(arg tracking_type)" type="int"/>
+  <rosparam command="load" file="$(find spline_tracking)/cfg/$(arg tracking_config).yaml"/>
+
+  <node pkg="spline_tracking" type="spline_tracking.py" name="spline_tracking" output="screen">
+    <param name="map_frame" value="$(arg map_frame)"/>
+    <param name="base_frame" value="$(arg base_frame)"/>
+    <param name="tf_timeout" value="$(arg tf_timeout)" type="double"/>
+  </node>
+  <node pkg="spline_tracking" type="region_detection.py" name="region_detection" output="screen">
+    <param name="map_frame" value="$(arg map_frame)"/>
+    <param name="base_frame" value="$(arg base_frame)"/>
+    <param name="tf_timeout" value="$(arg tf_timeout)" type="double"/>
+  </node>
+</launch>
