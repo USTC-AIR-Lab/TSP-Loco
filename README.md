@@ -4,18 +4,32 @@
 
 Accepted for publication in **[IEEE Robotics and Automation Practice (RA-P)](https://www.ieee-ras.org/publications/ra-p/)**, a peer-reviewed journal of the IEEE Robotics and Automation Society focused on real-world validation and practical impact.
 
-We developed six locomotion policies for the Unitree Go2 to handle obstacles ranging from pallets and pipes to open-riser stairs. The system earned **Second Prize** at the IROS 2025 Quadruped Robot Challenges (QRC).
+The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how well legged robots move across difficult terrain. At IROS 2025 in Hangzhou, the six lanes posed different challenges for foot placement, from deformable foam to gaps between stair treads. Our Unitree Go2 used a locomotion policy for each terrain and earned **Second Prize**. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
 
 ## See the Go2 in action
 
 ### Terrain-specific locomotion
 
 <p>
-  <a href="media/real-robot-pallets.mp4"><img src="media/real-robot-pallets.gif" width="400" alt="Go2 stepping onto a pallet on terrain C"></a>
-  <a href="media/stepfield-backward.mp4"><img src="media/stepfield-backward.gif" width="400" alt="Go2 walking backward across staggered wooden blocks on terrain E"></a>
+  <a href="media/rotating-ramps.mp4"><img src="media/rotating-ramps.gif" width="400" alt="A. Go2 crossing circular platforms on the rotating ramps"></a>
+  <a href="media/soft-foam-stepover.mp4"><img src="media/soft-foam-stepover.gif" width="400" alt="B. Competition soft-foam lane, followed by the B policy on a sloped stepover test rig"></a>
 </p>
 
-On [pallets and pipes (11 s)](media/real-robot-pallets.mp4), the Go2 steps up and crosses gaps between platforms. On [cubic stepfields (8 s)](media/stepfield-backward.mp4), it walks backward using the policy trained for that lane.
+[**A · Rotating ramps** (9 s)](media/rotating-ramps.mp4) shows the Go2 adjusting its footing between tilted platforms. [**B · Soft foam** (10 s)](media/soft-foam-stepover.mp4) opens on the competition lane, then shows the B policy stepping over staggered bars on the sloped test rig.
+
+<p>
+  <a href="media/real-robot-pallets.mp4"><img src="media/real-robot-pallets.gif" width="400" alt="Go2 stepping onto a pallet on terrain C"></a>
+  <a href="media/diagonal-k-rails.mp4"><img src="media/diagonal-k-rails.gif" width="400" alt="D. Go2 lifting its feet over diagonal wooden rails"></a>
+</p>
+
+On [**C · Pallets and pipes** (11 s)](media/real-robot-pallets.mp4), the Go2 steps up and crosses gaps between platforms. On [**D · Diagonal K-rails** (9 s)](media/diagonal-k-rails.mp4), it lifts its feet over successive angled rails.
+
+<p>
+  <a href="media/stepfield-backward.mp4"><img src="media/stepfield-backward.gif" width="400" alt="Go2 walking backward across staggered wooden blocks on terrain E"></a>
+  <a href="media/open-riser-stairs.mp4"><img src="media/open-riser-stairs.gif" width="400" alt="F. Go2 climbing open-riser stairs and reaching the landing"></a>
+</p>
+
+On [**E · Cubic stepfields** (8 s)](media/stepfield-backward.mp4), the Go2 walks backward across staggered blocks. On [**F · Open-riser stairs** (5 s)](media/open-riser-stairs.mp4), it climbs the flight to the landing.
 
 ### Body contact estimation and fall recovery
 
