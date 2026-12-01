@@ -11,25 +11,34 @@ The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how
 ### Terrain-specific locomotion
 
 <p>
-  <a href="media/rotating-ramps.mp4"><img src="media/rotating-ramps.gif" width="400" alt="A. Go2 crossing circular platforms on the rotating ramps"></a>
-  <a href="media/soft-foam-stepover.mp4"><img src="media/soft-foam-stepover.gif" width="400" alt="B. Competition soft-foam lane, followed by the B policy on a sloped stepover test rig"></a>
+  <a href="media/rotating-ramps.mp4"><img src="media/rotating-ramps.webp" width="400" alt="A. Go2 crossing tilted circular platforms and stepping onto the floor"></a>
+  <a href="media/soft-foam-stepover.mp4"><img src="media/soft-foam-stepover.webp" width="400" alt="B. Go2 entering the sloped stepover, crossing the wooden bars and stepping down on the far side"></a>
 </p>
 
-[**A · Rotating ramps** (9 s)](media/rotating-ramps.mp4) shows the Go2 adjusting its footing between tilted platforms. [**B · Soft foam** (10 s)](media/soft-foam-stepover.mp4) opens on the competition lane, then shows the B policy stepping over staggered bars on the sloped test rig.
+[**A · Rotating ramps** (12 s)](media/rotating-ramps.mp4) follows the Go2 across tilted disks and back onto the floor. [**B · Sloped stepover** (19 s)](media/soft-foam-stepover.mp4) shows the B policy on its physical test rig, from approach until the hind feet clear the last bar. The corresponding QRC lane used soft foam.
 
 <p>
-  <a href="media/real-robot-pallets.mp4"><img src="media/real-robot-pallets.gif" width="400" alt="Go2 stepping onto a pallet on terrain C"></a>
-  <a href="media/diagonal-k-rails.mp4"><img src="media/diagonal-k-rails.gif" width="400" alt="D. Go2 lifting its feet over diagonal wooden rails"></a>
+  <a href="media/real-robot-pallets.mp4"><img src="media/real-robot-pallets.webp" width="400" alt="C. Go2 crossing pallets of different heights and stepping off the last platform"></a>
+  <a href="media/diagonal-k-rails.mp4"><img src="media/diagonal-k-rails.webp" width="400" alt="D. Go2 entering the diagonal K-rails, crossing successive beams and leaving the wooden lane"></a>
 </p>
 
-On [**C · Pallets and pipes** (11 s)](media/real-robot-pallets.mp4), the Go2 steps up and crosses gaps between platforms. On [**D · Diagonal K-rails** (9 s)](media/diagonal-k-rails.mp4), it lifts its feet over successive angled rails.
+On [**C · Pallets and pipes** (22 s)](media/real-robot-pallets.mp4), the Go2 changes height between platforms, crosses a pipe and steps back onto level ground. On [**D · Diagonal K-rails** (20 s)](media/diagonal-k-rails.mp4), it crosses successive angled beams and clears the final rail with all four feet.
 
 <p>
-  <a href="media/stepfield-backward.mp4"><img src="media/stepfield-backward.gif" width="400" alt="Go2 walking backward across staggered wooden blocks on terrain E"></a>
-  <a href="media/open-riser-stairs.mp4"><img src="media/open-riser-stairs.gif" width="400" alt="F. Go2 climbing open-riser stairs and reaching the landing"></a>
+  <a href="media/stepfield-backward.mp4"><img src="media/stepfield-backward.webp" width="400" alt="E. Go2 backing onto the first blocks, turning and continuing across the cubic stepfield"></a>
+  <a href="media/open-riser-stairs.mp4"><img src="media/open-riser-stairs.webp" width="400" alt="F. Go2 climbing open-riser stairs and reaching the landing"></a>
 </p>
 
-On [**E · Cubic stepfields** (8 s)](media/stepfield-backward.mp4), the Go2 walks backward across staggered blocks. On [**F · Open-riser stairs** (5 s)](media/open-riser-stairs.mp4), it climbs the flight to the landing.
+On [**E · Cubic stepfield** (27 s)](media/stepfield-backward.mp4), the Go2 backs onto the first row, changes direction among the blocks and continues across the gaps. On [**F · Open-riser stairs** (6 s)](media/open-riser-stairs.mp4), it climbs from the foot of the stairs to the top landing.
+
+### Outdoor locomotion
+
+<p>
+  <a href="media/outdoor-gravel-and-terraces.mp4"><img src="media/outdoor-gravel-and-terraces.webp" width="400" alt="Go2 negotiating loose gravel and a grassy bank, then climbing broad outdoor steps"></a>
+  <a href="media/outdoor-steps.mp4"><img src="media/outdoor-steps.webp" width="400" alt="Go2 stepping onto timber platforms, climbing uneven stone steps and landing beyond a concrete barrier"></a>
+</p>
+
+[**Gravel, grass and terraced steps** (29 s)](media/outdoor-gravel-and-terraces.mp4) shows how the Go2 places its feet on loose stones, a grassy bank and broad steps. In [**Wooden platforms, stone steps and a concrete barrier** (34 s)](media/outdoor-steps.mp4), it climbs out of a grassy depression, negotiates uneven slabs and lands on the pavement beyond the barrier.
 
 ### Body contact estimation and fall recovery
 
@@ -40,14 +49,13 @@ On [**E · Cubic stepfields** (8 s)](media/stepfield-backward.mp4), the Go2 walk
 
 The [contact traces (12 s)](media/box-contact-estimates.mp4) show how predicted head and leg contact probabilities change as the robot crosses a 30 cm box in both directions. In the [recovery trial (4 s)](media/box-fall-recovery.mp4), the robot starts on its back inside a box and regains its footing.
 
-### Outdoor steps and full-course simulation
+### Full-course Gazebo replay
 
 <p>
-  <a href="media/outdoor-steps.mp4"><img src="media/outdoor-steps.gif" width="400" alt="Go2 climbing uneven stone steps outdoors"></a>
-  <a href="media/gazebo-course.mp4"><img src="media/gazebo-policy-switch.gif" width="400" alt="Gazebo replay showing the active policy changing from B to C at the region boundary"></a>
+  <a href="media/gazebo-course.mp4"><img src="media/gazebo-policy-switch.gif" width="560" alt="Gazebo replay showing the active policy changing from B to C at the region boundary"></a>
 </p>
 
-The [outdoor trial (10 s)](media/outdoor-steps.mp4) shows the Go2 climbing uneven stone steps. The [full A–F Gazebo replay (1 min 21 s, 1.5× playback)](media/gazebo-course.mp4) shows the active policy and the robot’s location on the course map.
+The [full A–F replay (1 min 21 s, 1.5× playback)](media/gazebo-course.mp4) shows the active policy and the robot’s location using Gazebo ground truth. At **0:50–1:14**, the robot turns for the cubic stepfield, walks backward through E and switches to the stair policy for F.
 
 ## How the system works
 
