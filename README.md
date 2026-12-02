@@ -1,13 +1,19 @@
-# Advancing Terrain-Specific Policies for Robust Deployment: Practical Quadruped Locomotion in IROS 2025 Quadruped Robot Challenges
+<h1 align="center">Advancing Terrain-Specific Policies for Robust Deployment: Practical Quadruped Locomotion in IROS 2025 Quadruped Robot Challenges</h1>
 
-**Yiming Jiang, Shuwei Yao, Chengzhen Yan, Xinhao Lu, Qingchen Liu<sup>\*</sup>, and Jiahu Qin**<br>
-Department of Automation, University of Science and Technology of China, Hefei 230027, China
+<h3 align="center">Yiming&nbsp;Jiang, Shuwei&nbsp;Yao, Chengzhen&nbsp;Yan, Xinhao&nbsp;Lu, Qingchen&nbsp;Liu<sup>*</sup>, and Jiahu&nbsp;Qin</h3>
 
-**TSP-Loco** (**T**errain-**S**pecific **P**olicies for Quadruped **Loco**motion)
+<p align="center">
+  Department of Automation, University of Science and Technology of China
+</p>
 
-Accepted for publication in **[IEEE Robotics and Automation Practice (RA-P)](https://www.ieee-ras.org/publications/ra-p/)**, a peer-reviewed journal of the IEEE Robotics and Automation Society focused on real-world validation and practical impact.
+<p align="center">
+  Accepted for publication in <a href="https://www.ieee-ras.org/publications/ra-p/"><strong>IEEE Robotics and Automation Practice (RA-P)</strong></a><br>
+  <em>A peer-reviewed journal of the IEEE Robotics and Automation Society focused on real-world validation.</em>
+</p>
 
-The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how well legged robots move across difficult terrain. At IROS 2025 in Hangzhou, the six lanes posed different challenges for foot placement, from deformable foam to gaps between stair treads. Our Unitree Go2 used a locomotion policy for each terrain and earned **Second Place**. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
+## The QRC course
+
+**TSP-Loco** (**T**errain-**S**pecific **P**olicies for Quadruped **Loco**motion) earned **Second Place** at the IROS 2025 Quadruped Robot Challenges (QRC) in Hangzhou. The six obstacle lanes pictured below tested foot placement on terrain ranging from soft foam to open-riser stairs. Our Unitree Go2 used a dedicated locomotion policy for each lane. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
 
 ![QRC course layout with photos of the Go2 on A (rotating ramps), B (soft foam), C (pallets and pipes), D (diagonal K-rails), E (cubic stepfields), and F (stairs)](media/qrc-course.jpg)
 
