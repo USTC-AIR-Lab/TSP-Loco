@@ -7,7 +7,7 @@ Department of Automation, University of Science and Technology of China, Hefei 2
 
 Accepted for publication in **[IEEE Robotics and Automation Practice (RA-P)](https://www.ieee-ras.org/publications/ra-p/)**, a peer-reviewed journal of the IEEE Robotics and Automation Society focused on real-world validation and practical impact.
 
-The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how well legged robots move across difficult terrain. At IROS 2025 in Hangzhou, the six lanes posed different challenges for foot placement, from deformable foam to gaps between stair treads. Our Unitree Go2 used a locomotion policy for each terrain and earned **Second Prize**. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
+The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how well legged robots move across difficult terrain. At IROS 2025 in Hangzhou, the six lanes posed different challenges for foot placement, from deformable foam to gaps between stair treads. Our Unitree Go2 used a locomotion policy for each terrain and earned **Second Place**. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
 
 ![QRC course layout with photos of the Go2 on A (rotating ramps), B (soft foam), C (pallets and pipes), D (diagonal K-rails), E (cubic stepfields), and F (stairs)](media/qrc-course.jpg)
 
