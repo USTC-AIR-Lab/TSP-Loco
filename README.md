@@ -1,10 +1,15 @@
 # Advancing Terrain-Specific Policies for Robust Deployment: Practical Quadruped Locomotion in IROS 2025 Quadruped Robot Challenges
 
-**TSP-Loco** takes its name from **T**errain-**S**pecific **P**olicies for Quadruped **Loco**motion.
+**Yiming Jiang, Shuwei Yao, Chengzhen Yan, Xinhao Lu, Qingchen Liu<sup>\*</sup>, and Jiahu Qin**<br>
+Department of Automation, University of Science and Technology of China, Hefei 230027, China
+
+**TSP-Loco** (**T**errain-**S**pecific **P**olicies for Quadruped **Loco**motion)
 
 Accepted for publication in **[IEEE Robotics and Automation Practice (RA-P)](https://www.ieee-ras.org/publications/ra-p/)**, a peer-reviewed journal of the IEEE Robotics and Automation Society focused on real-world validation and practical impact.
 
 The Quadruped Robot Challenges (QRC) use standardized obstacle lanes to test how well legged robots move across difficult terrain. At IROS 2025 in Hangzhou, the six lanes posed different challenges for foot placement, from deformable foam to gaps between stair treads. Our Unitree Go2 used a locomotion policy for each terrain and earned **Second Prize**. [Official QRC event page](https://rise.skku.edu/iros2025qrc)
+
+![QRC course layout with photos of the Go2 on A (rotating ramps), B (soft foam), C (pallets and pipes), D (diagonal K-rails), E (cubic stepfields), and F (stairs)](media/qrc-course.jpg)
 
 ## See the Go2 in action
 
@@ -34,11 +39,24 @@ On [**E · Cubic stepfield** (27 s)](media/stepfield-backward.mp4), the Go2 back
 ### Outdoor locomotion
 
 <p>
-  <a href="media/outdoor-gravel-and-terraces.mp4"><img src="media/outdoor-gravel-and-terraces.webp" width="400" alt="Go2 negotiating loose gravel and a grassy bank, then climbing broad outdoor steps"></a>
-  <a href="media/outdoor-steps.mp4"><img src="media/outdoor-steps.webp" width="400" alt="Go2 stepping onto timber platforms, climbing uneven stone steps and landing beyond a concrete barrier"></a>
+  <a href="media/outdoor-gravel-and-grass.mp4"><img src="media/outdoor-gravel-and-grass.webp" width="400" alt="Go2 walking over loose gravel and up a grassy bank beside a fence"></a>
+  <a href="media/outdoor-terraced-steps.mp4"><img src="media/outdoor-terraced-steps.webp" width="400" alt="Go2 climbing and descending broad terraced steps"></a>
 </p>
 
-[**Gravel, grass and terraced steps** (29 s)](media/outdoor-gravel-and-terraces.mp4) shows how the Go2 places its feet on loose stones, a grassy bank and broad steps. In [**Wooden platforms, stone steps and a concrete barrier** (34 s)](media/outdoor-steps.mp4), it climbs out of a grassy depression, negotiates uneven slabs and lands on the pavement beyond the barrier.
+[**Gravel and grass** (11 s)](media/outdoor-gravel-and-grass.mp4) · [**Terraced steps** (17 s)](media/outdoor-terraced-steps.mp4)
+
+<p>
+  <a href="media/outdoor-wooden-platforms.mp4"><img src="media/outdoor-wooden-platforms.webp" width="400" alt="Go2 climbing from a grassy depression onto wooden platforms with overhanging edges"></a>
+  <a href="media/outdoor-uneven-stone-steps.mp4"><img src="media/outdoor-uneven-stone-steps.webp" width="400" alt="Go2 climbing uneven stone steps with gaps between slabs"></a>
+</p>
+
+[**Wooden platforms** (15 s)](media/outdoor-wooden-platforms.mp4) · [**Uneven stone steps** (13 s)](media/outdoor-uneven-stone-steps.mp4)
+
+<p>
+  <a href="media/outdoor-concrete-barrier.mp4"><img src="media/outdoor-concrete-barrier.webp" width="400" alt="Go2 stepping over a concrete barrier and landing on the pavement beyond it"></a>
+</p>
+
+[**Concrete barrier** (7 s)](media/outdoor-concrete-barrier.mp4)
 
 ### Body contact estimation and fall recovery
 
